@@ -1,3 +1,4 @@
+import os
 import asyncio
 import html
 import logging
@@ -26,10 +27,10 @@ from aiogram.types import (
 )
 
 # ============================== SOZLAMALAR ==============================
-BOT_TOKEN = "BOT_TOKENNI_SHU_YERGA_YOZING"
-ADMIN_IDS = [123456789]  # admin Telegram ID lari
-POST_CHANNEL = -1001234567890  # kinolar avto yuboriladigan kanal ID si
-SUPPORT = "@admin_username"  # yordam uchun admin
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_IDS = [7992918113]
+POST_CHANNEL = -1001234567890
+SUPPORT = "@uzs_294"  # yordam uchun admin
 WEBAPP_URL = ""  # Web App havolasi (https bilan), bo'sh qolsa tugma chiqmaydi
 DB_PATH = "kinobot_v3.db"
 PER_PAGE = 8
@@ -51,7 +52,7 @@ logging.basicConfig(level=logging.INFO)
 router_admin = Router()
 router_user = Router()
 
-# ============================== TILLAR ==============================
+# ============================== TILLAR ============================
 LANG_IDX = {"uz": 0, "ru": 1, "kk": 2, "kaa": 3}
 LANG_PROMPT = "🌐 Tilni tanlang\nВыберите язык\nТілді таңдаңыз\nTildi saylań"
 
